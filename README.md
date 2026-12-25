@@ -36,6 +36,3 @@ A rule-based extraction system provides backup functionality when the Gemini API
 `streamlit run streamlit_app.py`
 
 5. Open the local URL displayed in the terminal.
-
-## Project Type
-Final-Year Mechanical Engineering Minor Project
