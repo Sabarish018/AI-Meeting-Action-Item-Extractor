@@ -1,0 +1,15 @@
+Meeting Title: Product Development Meeting
+
+Manager: We need to complete the product prototype by December 30, 2026.
+
+Karthik: I will prepare the product design by December 26, 2026.
+
+Divya: Please complete the material cost analysis by December 27, 2026.
+
+Manager: Karthik, please coordinate with the manufacturing team.
+
+Karthik: I will also prepare the production report.
+
+Divya: The testing documentation must be completed by December 29, 2026.
+
+Manager: Divya, please review the final prototype.

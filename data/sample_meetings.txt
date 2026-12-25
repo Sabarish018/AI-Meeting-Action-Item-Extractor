@@ -1,0 +1,14 @@
+
+Meeting Title: Website Development Meeting
+
+Manager: We need to complete the website redesign by January 3, 2027.
+
+Rahul: I will handle the homepage design and finish it by January 3.
+
+Priya: I will complete website testing by January 5, 2027.
+
+Manager: Rahul, please share the homepage design with me after completion.
+
+Rahul: Sure, I will share it once it is ready.
+
+Manager: Priya, please prepare the testing report as well.

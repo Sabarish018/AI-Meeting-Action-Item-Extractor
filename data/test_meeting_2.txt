@@ -1,0 +1,13 @@
+Meeting Title: AI Project Review
+
+Manager: We need to finish the project documentation by December 28, 2026.
+
+Arun: I will prepare the project documentation by December 27, 2026.
+
+Meena: I will complete the user interface testing by December 29, 2026.
+
+Manager: Arun, please send me the updated documentation.
+
+Arun: Sure, I will send it tomorrow.
+
+Meena: I will also prepare the testing report.

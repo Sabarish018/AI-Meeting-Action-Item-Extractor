@@ -1,0 +1,15 @@
+Meeting Title: Software Development Review
+
+Manager: We need to complete the dashboard development by December 30, 2026.
+
+Arun: I will prepare the dashboard design and send it to the manager by December 27, 2026.
+
+Priya: I will complete the database testing by 29/12/2026.
+
+Manager: Rahul, please review the application security.
+
+Rahul: I will prepare the security report.
+
+Priya: The final testing report should be submitted by December 31, 2026.
+
+Manager: We must finish the project documentation by January 2, 2027.

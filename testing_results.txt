@@ -1,0 +1,41 @@
+AI MEETING ACTION-ITEM EXTRACTOR
+FINAL EVALUATION REPORT
+
+Total Test Cases: 5
+Total Expected Action Items: 33
+Total Extracted Action Items: 31
+
+Task Identification Rate: 93.9%
+Exact Field Match Rate: 87.1%
+
+TEST RESULTS
+
+Test 1: 4/5 identified
+Test 2: 4/5 identified
+Test 3: 7/7 identified
+Test 4: 8/8 identified
+Test 5: 8/8 identified
+
+Correctly Matched Records: 27
+Partial Records: 4
+Missing Deadline Records: 2
+Missing Owner Records: 2
+Missed Action Items: 2
+
+OBSERVATIONS
+
+1. Gemini successfully extracted most meeting action items.
+2. Some general manager instructions were missed.
+3. Some deadlines and owners were not identified correctly.
+4. The application supports CSV export.
+5. A rule-based fallback system works when Gemini is unavailable.
+
+LIMITATION
+
+Test 5 is a duplicate of Test 4.
+Different owner assignments were observed across repeated runs.
+
+CONCLUSION
+
+The application successfully demonstrates AI-based
+meeting action-item extraction with a rule-based fallback.
